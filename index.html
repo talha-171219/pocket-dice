@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Pocket Dice & Spin — Glassy Modern Web App</title>
+	<link rel="stylesheet" href="style.css">
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+	<div id="app">
+		<header class="topbar glassy">
+			<div class="brand">🎲 Pocket Dice & Spin</div>
+			<button id="theme-toggle" class="btn ghost" title="Toggle dark/light mode">🌙</button>
+		</header>
+		<main class="main-section">
+			<div class="card-group">
+				<div class="card glassy" id="dice-card">
+					<h2>Dice Roller</h2>
+					<div class="dice-row" id="dice-row"></div>
+					<div class="dice-controls">
+						<label>Dice: <input type="number" id="dice-count" min="1" max="6" value="1"></label>
+						<button class="btn" id="roll-btn">Roll</button>
+					</div>
+				</div>
+				<div class="card glassy" id="coin-card">
+					<h2>Coin Toss</h2>
+					<div class="coin-area">
+						<div class="coin" id="coin"></div>
+					</div>
+					<button class="btn" id="flip-btn">Flip</button>
+				</div>
+				<div class="card glassy" id="spin-card">
+					<h2>Spin Wheel</h2>
+					<canvas id="wheel-canvas" width="220" height="220"></canvas>
+					<div class="spin-controls">
+						<input type="text" id="spin-input" placeholder="Add item & press Enter">
+						<button class="btn" id="spin-btn">Spin</button>
+					</div>
+					<div class="spin-items" id="spin-items"></div>
+				</div>
+			</div>
+			<div class="card glassy history-card" id="history-card">
+				<h2>History</h2>
+				<ul id="history-list"></ul>
+				<button class="btn secondary" id="reset-btn">Reset History</button>
+			</div>
+		</main>
+		<footer class="footer glassy">Made with ❤ for fun</footer>
+		<div id="modal-root"></div>
+	</div>
+	<script src="app.js"></script>
+</body>
+</html>
